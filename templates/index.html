@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mazero UGC Content Agent</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Roboto+Serif:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Mazero</h1>
+    <p class="subtitle">AI UGC Content Agent</p>
+  </header>
+
+  <main>
+    <section class="agent-panel">
+      <div class="form-container">
+        <h2>Create UGC Content</h2>
+        <p class="form-description">Generate authentic, platform-native content that converts. Powered by AI, crafted for humans.</p>
+
+        <form id="ugc-form">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="content_type">Content Type</label>
+              <select id="content_type" name="content_type" required>
+                <option value="caption">Caption</option>
+                <option value="video_script">Video Script</option>
+                <option value="review">Review</option>
+                <option value="blog_post">Blog Post</option>
+                <option value="ad_copy">Ad Copy</option>
+                <option value="email">Email</option>
+                <option value="story_carousel">Story / Carousel</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="platform">Platform</label>
+              <select id="platform" name="platform" required>
+                <option value="instagram">Instagram</option>
+                <option value="tiktok">TikTok</option>
+                <option value="twitter">Twitter / X</option>
+                <option value="linkedin">LinkedIn</option>
+                <option value="facebook">Facebook</option>
+                <option value="youtube">YouTube</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="tone">Tone</label>
+              <select id="tone" name="tone" required>
+                <option value="casual">Casual</option>
+                <option value="professional">Professional</option>
+                <option value="enthusiastic">Enthusiastic</option>
+                <option value="witty">Witty</option>
+                <option value="inspirational">Inspirational</option>
+                <option value="edgy">Edgy</option>
+                <option value="luxury">Luxury</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="num_variations">Variations</label>
+              <select id="num_variations" name="num_variations">
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3" selected>3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="brand_name">Brand Name</label>
+            <input type="text" id="brand_name" name="brand_name" placeholder="e.g. Mazero" required />
+          </div>
+
+          <div class="form-group">
+            <label for="product_or_service">Product or Service</label>
+            <input type="text" id="product_or_service" name="product_or_service" placeholder="e.g. AI-powered digital marketing strategy service" required />
+          </div>
+
+          <div class="form-group">
+            <label for="target_audience">Target Audience</label>
+            <input type="text" id="target_audience" name="target_audience" placeholder="e.g. small business owners, DTC brands, entrepreneurs" />
+          </div>
+
+          <div class="form-group">
+            <label for="key_message">Key Message</label>
+            <textarea id="key_message" name="key_message" rows="2" placeholder="e.g. Transform your marketing ROI with AI-driven strategy"></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="additional_context">Additional Context <span class="optional">(optional)</span></label>
+            <textarea id="additional_context" name="additional_context" rows="3" placeholder="Any extra details — brand voice guidelines, competitor info, seasonal context, etc."></textarea>
+          </div>
+
+          <button type="submit" id="generate-btn">
+            <span class="btn-text">Generate Content</span>
+            <span class="btn-loading" style="display:none;">
+              <span class="spinner"></span> Generating...
+            </span>
+          </button>
+        </form>
+      </div>
+
+      <div class="results-container" id="results-container" style="display:none;">
+        <div class="results-header">
+          <h2>Generated Content</h2>
+          <div class="results-meta" id="results-meta"></div>
+        </div>
+        <div id="results-content"></div>
+        <div class="usage-tips" id="usage-tips"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2025 Mazero. Strategy, Elevated.
+  </footer>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
